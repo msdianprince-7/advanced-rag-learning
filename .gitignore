@@ -1,0 +1,19 @@
+# Python
+__pycache__/
+*.py[oc]
+*.egg-info/
+
+# Virtual environments
+.venv/
+venv/
+
+# Environment variables / secrets
+.env
+
+# Local sample data (not committed)
+data/
+
+# Editors
+.vscode/
+.idea/
+.ipynb_checkpoints/
