@@ -17,3 +17,6 @@ data/
 .vscode/
 .idea/
 .ipynb_checkpoints/
+
+# Local vector databases
+chroma_db/
